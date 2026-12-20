@@ -20,17 +20,17 @@
 _Fairing made by CHN · Y.N._  
 _Ipse se nihil scire id unum sciat_   
  
-**© 2026 YINIAN，本文著作权归本人所有**  
+**© 2026 YINIAN，本文采用 CC BY 4.0 许可协议**
 
-文字全文禁止任何形式转载、摘编、复制及二次使用，未经书面许可不得引用大段原文  
+允许任何个人或商业、非商业用途的转载、摘编、复制、改编及二次使用，但必须标注出处：注明作者 YINIAN，并附上原文来源链接（https://github.com/YINIANnew/devAItutorial），如对内容有修改请一并说明  
 
-本人口播视频可以进行非商业搬运，许可仅针对视频文件本身，不代表授权提取视频内的文字内容另行发布文章、文稿  
+许可协议全文：https://creativecommons.org/licenses/by/4.0/deed.zh-hans  
 
-**© 2026 YINIAN Copyright**  
+**© 2026 YINIAN. Licensed under CC BY 4.0.**  
 
-The text in full is prohibited from any form of reproduction, excerpting, copying, or secondary use. Without written permission, large portions of the original text may not be quoted.  
+You may reproduce, excerpt, copy, adapt and reuse the text for any commercial or non-commercial purpose, provided you give appropriate credit to YINIAN, include a link to the original source (https://github.com/YINIANnew/devAItutorial), and indicate if changes were made.  
 
-My narrated videos may be transferred for non-commercial purposes; this permission only applies to the video files themselves and does not authorize extracting the text content from the videos to publish as separate articles or manuscripts.  
+License: https://creativecommons.org/licenses/by/4.0/  
 
 ***
 
@@ -70,7 +70,7 @@ Visit: [Devynhub](https://devynhub.org "Devynhub")
 To be frank: there may well be mistakes in this work. Corrections are always welcome. I do not beat around the bush — if you point out a genuine, useful issue, no matter how bluntly, feel free to let me know. I will publicly acknowledge your contribution in the README.  
 
 ### License
-All content is original work. All rights reserved.  
+All content is licensed under CC BY 4.0. You may use it for any commercial or non-commercial purpose, provided you credit YINIAN and link to https://github.com/YINIANnew/devAItutorial (and indicate if changes were made).  
 
 ***
 
@@ -106,4 +106,4 @@ All content is original work. All rights reserved.
 本人……怎么说呢，反正很可能有错吧，欢迎指正，我不喜欢绕弯子，只要你提出来的是真实有用的，那么不管是犀利还是怎么样，欢迎告诉我，我会在readme里面公开感谢的  
 
 ### License
-本人全程原创，保留所有权利  
+本文采用 CC BY 4.0 许可协议，允许任何商业及非商业使用，但必须标注出处：注明作者 YINIAN 并附原文链接 https://github.com/YINIANnew/devAItutorial，如有修改请一并说明  
