@@ -1,10 +1,10 @@
-# AI全栈开发教程
+﻿# AI全栈开发教程
 # Tutorials of Multi-stack Developing by AI
 ## 意念版本
 ## made by YINIAN
 
 [![Douyin-意念](https://img.shields.io/badge/Douyin-%E6%84%8F%E5%BF%B5-blue?logo=Tiktok&logoColor=white&labelColor=black&color=blue)](https://www.douyin.com/user/MS4wLjABAAAAInTwM-JRLhLvVG2fxABZBWZDZltB7GEWYGAdLil5P7E)
-<a href="https://devynhub.org"><img src="logo.svg" height="22" alt="Devynhub"> Devynhub</a>
+[![Devynhub](devynhub-badge.svg)](https://devynhub.org)
 
 ***
 
@@ -64,7 +64,7 @@ There are 26 chapters in total, structured following the outline shown in the fi
 #### About the Author
 YINIAN — yes, the same person behind the YINIAN persona. Find me on Douyin: @yinianalgebra. I am present on other platforms too, but I will leave those for you to discover.  
 Visit: [Devynhub](https://devynhub.org "Devynhub")  
-<a href="https://devynhub.org"><img src="logo.svg" height="22" alt="Devynhub"> Devynhub</a>
+[![Devynhub](devynhub-badge.svg)](https://devynhub.org)
 
 #### Feedback & Corrections
 To be frank: there may well be mistakes in this work. Corrections are always welcome. I do not beat around the bush — if you point out a genuine, useful issue, no matter how bluntly, feel free to let me know. I will publicly acknowledge your contribution in the README.  
@@ -100,7 +100,7 @@ All content is original work. All rights reserved.
 #### 作者介绍
 意念，没错，也是意念的躯壳，抖音yinianalgebra，其他平台其实也有但是不想说……  
 来玩：[Devynhub](https://devynhub.org "Devynhub")
-<a href="https://devynhub.org"><img src="logo.svg" height="22" alt="Devynhub"> Devynhub</a>
+[![Devynhub](devynhub-badge.svg)](https://devynhub.org)
 
 #### 欢迎指正
 本人……怎么说呢，反正很可能有错吧，欢迎指正，我不喜欢绕弯子，只要你提出来的是真实有用的，那么不管是犀利还是怎么样，欢迎告诉我，我会在readme里面公开感谢的  
